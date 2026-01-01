@@ -1,5 +1,5 @@
 import {test, expect} from "@playwright/test";
-test("Verify page Title",async({page})=>{
+test("Verify pages Title",async({page})=>{
 
  await page.goto("https://uat.grovercare.com/");
 
